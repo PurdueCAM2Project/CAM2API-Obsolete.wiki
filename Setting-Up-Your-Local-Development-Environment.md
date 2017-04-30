@@ -107,6 +107,17 @@ Check Django Version:
      (venv)$ which django-admin.py
 
 ## Adding Heroku Remote to Git Repository 
+
+Install Heroku CLI:
+
+```bash
+$ sudo apt-get install software-properties-common # debian only
+$ sudo add-apt-repository "deb https://cli-assets.heroku.com/branches/stable/apt ./"
+$ curl -L https://cli-assets.heroku.com/apt/release.key | sudo apt-key add -
+$ sudo apt-get update
+$ sudo apt-get install heroku
+```
+
 Add Heroku Remote to Git:
 
      (venv)$ heroku git:remote –a <my Heroku Instance>
