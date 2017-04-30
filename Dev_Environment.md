@@ -2,7 +2,7 @@
 ## Setting Up git and Downloading Repository
 Install git:
 
-     sudo apt-get install git
+     sudo apt-get install git 
 
 Download Repository:
 
@@ -11,7 +11,7 @@ Download Repository:
 ## Creating Local Settings
 Create Local Settings settings_local.py:
 
-```
+```python
 # Django settings for NetworkCamerasAPI project.
 import os
 print("Imported Local Settings......")
