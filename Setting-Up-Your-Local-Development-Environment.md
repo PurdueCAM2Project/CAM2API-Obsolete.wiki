@@ -1,3 +1,4 @@
+# [Video Link](https://youtu.be/82s6KCKq8dU)
 ## Setting Up git and Downloading Repository
 Install git:
 
