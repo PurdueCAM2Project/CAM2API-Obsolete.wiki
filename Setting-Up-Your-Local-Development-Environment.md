@@ -1,4 +1,3 @@
-# Setting Up Your Local Development Environment 
 ## Setting Up git and Downloading Repository
 Install git:
 
