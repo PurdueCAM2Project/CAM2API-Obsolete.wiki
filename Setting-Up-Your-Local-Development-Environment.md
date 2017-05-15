@@ -39,8 +39,18 @@ DEBUG = True
 ```
 
 
-## Installing Dependencies: 
+## Installing Dependencies (Ubuntu): 
 `sudo apt-get install `
+* python-dev 
+* libpq-dev 
+* postgresql 
+* postgresql-contrib 
+* postgis
+* python3-pip 
+* python3-venv
+
+## Installing Dependencies (Brew): 
+`brew install  `
 * python-dev 
 * libpq-dev 
 * postgresql 
