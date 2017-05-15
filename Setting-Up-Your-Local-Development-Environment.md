@@ -1,4 +1,4 @@
-# [Video Link](https://youtu.be/82s6KCKq8dU)
+# Watch the Video [Video Link](https://youtu.be/82s6KCKq8dU)
 ## Setting Up git and Downloading Repository
 Install git:
 
@@ -38,10 +38,8 @@ DATABASES = {
 DEBUG = True
 ```
 
-
 ## Installing Dependencies: 
-### Ubuntu:
-`sudo apt-get install `
+`sudo apt-get install`
 * python-dev 
 * libpq-dev 
 * postgresql 
@@ -49,11 +47,6 @@ DEBUG = True
 * postgis
 * python3-pip 
 * python3-venv
-
-### Brew:
-`brew install`
-* postgresql 
-* postgis
 
 ## Configuring Postgreql database
 Switch to postgresql user:
