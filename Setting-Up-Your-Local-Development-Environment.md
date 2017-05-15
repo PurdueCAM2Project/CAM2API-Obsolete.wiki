@@ -39,7 +39,8 @@ DEBUG = True
 ```
 
 
-## Installing Dependencies (Ubuntu): 
+## Installing Dependencies: 
+### Ubuntu:
 `sudo apt-get install `
 * python-dev 
 * libpq-dev 
@@ -49,15 +50,10 @@ DEBUG = True
 * python3-pip 
 * python3-venv
 
-## Installing Dependencies (Brew): 
-`brew install  `
-* python-dev 
-* libpq-dev 
+### Brew:
+`brew install`
 * postgresql 
-* postgresql-contrib 
 * postgis
-* python3-pip 
-* python3-venv
 
 ## Configuring Postgreql database
 Switch to postgresql user:
