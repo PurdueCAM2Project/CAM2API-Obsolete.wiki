@@ -15,7 +15,7 @@ Create Local Settings settings_local.py:
 # Django settings for NetworkCamerasAPI project.
 import os
 print("Imported Local Settings......")
-SECRET_KEY = <Secret>
+SECRET_KEY = <Replace With Secret Key>
 ALLOWED_HOSTS = ['*']
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
